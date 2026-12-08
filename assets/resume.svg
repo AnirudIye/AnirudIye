@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="108" height="36" viewBox="0 0 108 36" role="img" aria-label="resume">
+<rect x="0.5" y="0.5" width="107" height="35" rx="10" fill="#0d1117" stroke="#30363d"/>
+<g transform="translate(14,9)" fill="none" stroke="#e3b341" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 1 H11 L15 5 V17 H3 Z"/><path d="M11 1 V5 H15"/><path d="M6 9 H12 M6 12 H12"/></g>
+<text x="42" y="23.2" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#e6edf3" textLength="50.4" lengthAdjust="spacingAndGlyphs">resume</text>
+</svg>
