@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://www.linkedin.com/in/anirud-iyengar-93b0ba3b5/"><img src="assets/linkedin.svg" alt="linkedin" height="36"></a>
-<a href="https://anirudiye.github.io/resume.html"><img src="assets/resume.svg" alt="resume" height="36"></a>
+<a href="assets/resume.pdf"><img src="assets/resume.svg" alt="resume" height="36"></a>
 <a href="mailto:iyengar.anirud@gmail.com"><img src="assets/email.svg" alt="email" height="36"></a>
 
 </div>
@@ -33,6 +33,22 @@ ai code review for github pull requests and whole repos. pairs static analysis (
 </tr>
 <tr>
 <td>
+<a href="https://github.com/anujmish1229/poltar"><b>poltar</b></a>
+<code>swift</code> <code>swiftui</code> <code>roomplan</code> <code>arkit</code> <code>scenekit</code>
+<br>
+built for uofthacks hack-or-treat. ios app that lidar-scans a room and furnishes it from a style prompt with real products guaranteed to fit. the layout solver, 3d/ar viewer and llm all run on-device
+</td>
+</tr>
+<tr>
+<td>
+<b>kestrel</b>
+<code>python</code> <code>opencv</code> <code>raspberry pi</code> <code>px4</code> <code>mavlink</code>
+<br>
+a drone that recognizes a face and follows it. a raspberry pi 4 runs face detection and recognition at ~14 fps and steers a px4 pixhawk over mavlink to keep that person in frame
+</td>
+</tr>
+<tr>
+<td>
 <a href="https://github.com/AnirudIye/fightprob"><b>fightprob</b></a>
 <code>python</code>
 <br>
@@ -49,8 +65,18 @@ in-fight winner probability for mma from round stats and broadcast video, scored
 digital wardrobe from photos of your clothes, auto-tagged by claude vision. recommends outfits from the weather, your calendar and each event's dress code, with ai styling chat and camera try-on
 </td>
 </tr>
+<tr>
+<td>
+<a href="https://www.roblox.com/games/126994628128588/Clear-A-Yard"><b>clear a yard</b></a> · <a href="https://www.roblox.com/games/126994628128588/Clear-A-Yard">play</a>
+<code>luau</code> <code>roblox</code>
+<br>
+<b>16.8k visits · 217 favorites</b>
+<br>
+roblox incremental simulator i led development on for cordate studios. datastore saves with 90-second autosaves, a 9-stage tutorial, daily rewards and quests, checked by 57 tests
+</td>
+</tr>
 </table>
 
 ### stack
 
-typescript · python · react · next.js · fastapi · postgres · sqlalchemy · redis · unity · arduino
+typescript · python · react · next.js · fastapi · postgres · sqlalchemy · redis · swift · luau · unity · arduino
