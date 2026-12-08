@@ -10,7 +10,7 @@
 ### currently
 
 - first-year computer science at the **university of waterloo**
-- building web apps, roblox games and drones
+- building web apps, ML trading models, and drones 
 - looking for **summer 2027** software engineering co-ops
 
 ### things i've built
