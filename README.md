@@ -1,6 +1,5 @@
 <div align="center">
 
-<a href="https://anirudiye.github.io"><img src="assets/website.svg" alt="website" height="36"></a>
 <a href="https://www.linkedin.com/in/anirud-iyengar-93b0ba3b5/"><img src="assets/linkedin.svg" alt="linkedin" height="36"></a>
 <a href="https://anirudiye.github.io/resume.html"><img src="assets/resume.svg" alt="resume" height="36"></a>
 <a href="mailto:iyengar.anirud@gmail.com"><img src="assets/email.svg" alt="email" height="36"></a>
