@@ -50,12 +50,12 @@ a drone that recognizes a face and follows it. a raspberry pi 4 runs face detect
 </tr>
 <tr>
 <td>
-<a href="https://github.com/AnirudIye/fightprob"><b>fightprob</b></a>
+<a href="https://github.com/AnirudIye/strikeline"><b>strikeline</b></a> · <a href="https://anirudiye.github.io/strikeline/">visit</a>
 <code>python</code>
 <br>
 <b>76.4% winner picks at round breaks vs 68.2% for kalshi and polymarket</b>
 <br>
-in-fight winner probability for mma from round stats and broadcast video, scored against live exchange prices on the 58 newest fights. research only, places no orders
+in-fight winner probability for mma from round stats and broadcast video, scored against live exchange prices on the 58 newest fights. paper-trades kalshi during live cards, with an opt-in mode that places real orders
 </td>
 </tr>
 <tr>
