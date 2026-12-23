@@ -21,7 +21,7 @@
 <a href="https://github.com/AnirudIye/FootyBoard"><b>footyboard</b></a> · <a href="https://www.footyboard.me">visit</a>
 <code>typescript</code> <code>react</code> <code>konva</code> <code>postgres</code> <code>websockets</code>
 <br>
-collaborative soccer tactics board. set up formations, draw runs and passes, storyboard them across frames and export to png, gif or webm. rooms sync live over websockets, join by link or a six-letter code, and an assistant edits the board from plain language. Sometimes offline because my PC (server for the site) is off, check later
+collaborative soccer tactics board. set up formations, draw runs and passes, storyboard them across frames and export to png, gif or webm. rooms sync live over websockets, join by link or a six-letter code, and an assistant edits the board from plain language. Sometimes offline because my PC (cloudflared tunnel) is off, check later
 </td>
 </tr>
 <tr>
