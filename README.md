@@ -26,6 +26,16 @@ collaborative soccer tactics board. set up formations, draw runs and passes, sto
 </tr>
 <tr>
 <td>
+<a href="https://github.com/AnirudIye/railguard"><b>railguard</b></a> · <a href="https://anirudiye.github.io/railguard/">visit</a>
+<code>java</code> <code>kafka streams</code> <code>python</code> <code>scikit-learn</code> <code>postgres</code>
+<br>
+<b>99% of payments decided within 75 ms, at 1,000 a second on one laptop</b>
+<br>
+fraud detector that allows, holds or blocks simulated instant payments as they arrive. when its model starts missing fraud, it trains a new one, which someone other than its developer has to validate and approve before it goes live
+</td>
+</tr>
+<tr>
+<td>
 <a href="https://github.com/AnirudIye/difflens"><b>difflens</b></a> · <a href="https://difflens-zeta.vercel.app/demo">demo</a>
 <code>python</code> <code>fastapi</code> <code>next.js</code> <code>postgres</code> <code>redis</code>
 <br>
