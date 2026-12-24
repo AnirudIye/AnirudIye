@@ -90,4 +90,4 @@ roblox incremental simulator i led development on for cordate studios. datastore
 
 ### stack
 
-typescript · python · react · next.js · fastapi · postgres · sqlalchemy · redis · swift · luau · unity · arduino
+typescript · python · java · react · next.js · fastapi · postgres · sqlalchemy · redis · kafka · swift · luau · unity · arduino
