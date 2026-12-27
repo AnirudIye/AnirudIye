@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://anirudiye.github.io/"><img src="assets/website.svg" alt="website" height="36"></a>
+<a href="https://anirud.ca/"><img src="assets/website.svg" alt="website" height="36"></a>
 <a href="https://www.linkedin.com/in/anirud-iyengar-93b0ba3b5/"><img src="assets/linkedin.svg" alt="linkedin" height="36"></a>
 <a href="assets/resume.pdf"><img src="assets/resume.svg" alt="resume" height="36"></a>
 <a href="mailto:iyengar.anirud@gmail.com"><img src="assets/email.svg" alt="email" height="36"></a>
@@ -26,7 +26,7 @@ collaborative soccer tactics board. set up formations, draw runs and passes, sto
 </tr>
 <tr>
 <td>
-<a href="https://github.com/AnirudIye/railguard"><b>railguard</b></a> · <a href="https://anirudiye.github.io/railguard/">visit</a>
+<a href="https://github.com/AnirudIye/railguard"><b>railguard</b></a> · <a href="https://anirud.ca/railguard/">visit</a>
 <code>java</code> <code>kafka streams</code> <code>python</code> <code>scikit-learn</code> <code>postgres</code>
 <br>
 <b>99% of payments decided within 75 ms, at 1,000 a second on one laptop</b>
@@ -60,7 +60,7 @@ a drone that finds a face and turns to keep it in frame. a raspberry pi 4 detect
 </tr>
 <tr>
 <td>
-<a href="https://github.com/AnirudIye/strikeline"><b>strikeline</b></a> · <a href="https://anirudiye.github.io/strikeline/">visit</a>
+<a href="https://github.com/AnirudIye/strikeline"><b>strikeline</b></a> · <a href="https://anirud.ca/strikeline/">visit</a>
 <code>python</code>
 <br>
 <b>76.4% winner picks at round breaks vs 68.2% for kalshi and polymarket</b>
