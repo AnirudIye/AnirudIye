@@ -52,7 +52,7 @@ built for uofthacks hack-or-treat. ios app that lidar-scans a room and furnishes
 </tr>
 <tr>
 <td>
-<b>kestrel</b>
+<a href="https://github.com/aaronkoolkoder/kestrel"><b>kestrel</b></a>
 <code>python</code> <code>opencv</code> <code>raspberry pi</code> <code>px4</code> <code>mavlink</code>
 <br>
 a drone that finds a face and turns to keep it in frame. a raspberry pi 4 detects faces at ~14 fps and steers a px4 pixhawk over mavlink
